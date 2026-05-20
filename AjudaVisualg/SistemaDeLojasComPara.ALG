@@ -1,8 +1,8 @@
 Algoritmo "sistema de lojas"
-// Disciplina   : [Tecnica de linguagem de programaÁ„o]
-// Professor   : JosÈ Rom·rio da ConceiÁ„o Sebasti„o "Ekuikui" 
-// DescriÁ„o   : sistema de loja
-// Autor(a)    : Grupo n∫ 4 turma E
+// Disciplina   : [Tecnica de linguagem de programa√ß√£o]
+// Professor   : Jos√© Rom√°rio da Concei√ß√£o Sebasti√£o "Ekuikui" 
+// Descri√ß√£o   : sistema de loja
+// Autor(a)    : Grupo n¬∫ 4 turma E
 // Data atual  : 5/19/2026
 Var
    // Vetores para armazenar os produtos
@@ -10,7 +10,7 @@ Var
    preco: vetor[1..5] de real
    qtd: vetor[1..5] de inteiro
 
-   // Vari·veis auxiliares
+   // Vari√°veis auxiliares
    opcao, i, cod, qtd_venda: inteiro
    total_venda: real
    continuar: caractere
@@ -26,13 +26,13 @@ Inicio
    Repita
       Limpatela
       Escreval("================ SISTEMA DE LOJA ================")
-      Escreval("1 - Cadastrar 10 Produtos")
+      Escreval("1 - Cadastrar 5 Produtos")
       Escreval("2 - Listar Produtos")
       Escreval("3 - Consultar Estoque")
       Escreval("4 - Realizar Venda")
       Escreval("5 - Sair")
       Escreval("================================================")
-      Escreva("Escolha uma opÁ„o: ")
+      Escreva("Escolha uma op√ß√£o: ")
       Leia(opcao)
 
       Escolha opcao
@@ -44,20 +44,20 @@ Inicio
             Escreval("Produto ", i)
             Escreva("Nome: ")
             Leia(nome[i])
-            Escreva("PreÁo: R$ ")
+            Escreva("Pre√ßo: R$ ")
             Leia(preco[i])
             Escreva("Quantidade em estoque: ")
             Leia(qtd[i])
             Escreval("")
          Fimpara
-         Escreval("Cadastro concluÌdo! Pressione Enter para voltar.")
+         Escreval("Cadastro conclu√≠do! Pressione Enter para voltar.")
          Leia(continuar)
 
       Caso 2
          // Listar produtos
          Limpatela
          Escreval("--- LISTA DE PRODUTOS ---")
-         Escreval("Cod | Produto | PreÁo | Qtd")
+         Escreval("Cod | Produto | Pre√ßo | Qtd")
          Escreval("----------------------------------------")
          Para i <- 1 ate 5 faca
             Se nome[i] <> "" entao
@@ -73,19 +73,19 @@ Inicio
          // Consultar estoque de um produto
          Limpatela
          Escreval("--- CONSULTAR ESTOQUE ---")
-         Escreva("Digite o cÛdigo do produto [1-10]: ")
+         Escreva("Digite o c√≥digo do produto [1-5]: ")
          Leia(cod)
 
          Se (cod >= 1) e (cod <= 5) entao
             Se nome[cod] <> "" entao
                Escreval("Produto: ", nome[cod])
-               Escreval("PreÁo: R$ ", preco[cod]:8:2)
+               Escreval("Pre√ßo: R$ ", preco[cod]:8:2)
                Escreval("Quantidade em estoque: ", qtd[cod])
             Senao
-               Escreval("Produto n„o cadastrado!")
+               Escreval("Produto n√£o cadastrado!")
             Fimse
          Senao
-            Escreval("CÛdigo inv·lido!")
+            Escreval("C√≥digo inv√°lido!")
          Fimse
          Escreval("Pressione Enter para voltar.")
          Leia(continuar)
@@ -94,13 +94,13 @@ Inicio
          // Realizar venda
          Limpatela
          Escreval("--- REALIZAR VENDA ---")
-         Escreva("Digite o cÛdigo do produto [1-10]: ")
+         Escreva("Digite o c√≥digo do produto [1-5]: ")
          Leia(cod)
 
          Se (cod >= 1) e (cod <= 5) entao
             Se nome[cod] <> "" entao
                Escreval("Produto: ", nome[cod])
-               Escreval("Estoque disponÌvel: ", qtd[cod])
+               Escreval("Estoque dispon√≠vel: ", qtd[cod])
                Escreva("Quantidade para vender: ")
                Leia(qtd_venda)
 
@@ -117,10 +117,10 @@ Inicio
                   Escreval("Estoque insuficiente!")
                Fimse
             Senao
-               Escreval("Produto n„o cadastrado!")
+               Escreval("Produto n√£o cadastrado!")
             Fimse
          Senao
-            Escreval("CÛdigo inv·lido!")
+            Escreval("C√≥digo inv√°lido!")
          Fimse
          Escreval("Pressione Enter para voltar.")
          Leia(continuar)
@@ -129,7 +129,7 @@ Inicio
          Escreval("Saindo do sistema...")
 
       Outrocaso
-         Escreval("OpÁ„o inv·lida!")
+         Escreval("Op√ß√£o inv√°lida!")
          Escreval("Pressione Enter para voltar.")
          Leia(continuar)
       Fimescolha
